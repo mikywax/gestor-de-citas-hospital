@@ -1,0 +1,8 @@
+{
+  "server": "localhost",
+  "port": 1433,
+  "database": "CentroMedicoLindavista",
+  "user": "TU_USUARIO",
+  "password": "TU_CONTRASENA",
+  "encrypt": false
+}

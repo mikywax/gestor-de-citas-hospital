@@ -1,0 +1,8 @@
+ACTUALIZACIÓN DE PERFILES — Centro Médico Lindavista
+1. Detener npm start con Ctrl+C. Guardar copia de server.js, db.js y public.
+2. En SSMS, con autenticación Windows, ejecutar únicamente 05_ampliacion_perfiles.sql completo. No ejecutar 01_estructura.sql: borra la base.
+3. Copiar server.js, db.js y public al proyecto, reemplazando los anteriores. Copiar config.example.json como config.json, completar tus credenciales locales y conservar package.json, node_modules y scripts originales.
+4. npm start y abrir http://localhost:3000. Ctrl+F5 para recargar.
+Cuentas de demostración originales: admin@lindavista.mx / Admin1234; recepcion01@lindavista.mx / Recep1234; doctor01@lindavista.mx / Doctor123.
+Las bajas de doctores con citas pendientes se rechazan hasta resolverlas. Los pagos y devoluciones son registros simulados. No se permite cancelar una cita ya iniciada. No se crean administradores desde el portal.
+Validado: sintaxis JavaScript. Pendiente: ejecutar SQL y probar en SQL Server local.

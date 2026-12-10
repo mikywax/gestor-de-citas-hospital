@@ -1,0 +1,16 @@
+{
+  "name": "centro-medico-lindavista",
+  "version": "1.0.0",
+  "description": "Sistema de citas del Centro Médico Lindavista (Proyecto Final Bases de Datos, Equipo 4, 3CV3)",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "mssql": "^11.0.1"
+  }
+}
